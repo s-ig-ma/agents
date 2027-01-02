@@ -1,4 +1,0 @@
-openai-agents
-python-telegram-bot
-python-dotenv
-requests

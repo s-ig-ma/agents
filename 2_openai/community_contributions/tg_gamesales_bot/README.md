@@ -75,16 +75,6 @@ You now have **two different codes**. Don't mix them up:
 
 ### 5. Fill in your settings
 
-Copy the example settings file:
-
-```bash
-# Mac / Linux
-cp _.env.example .env
-
-# Windows (Command Prompt)
-copy _.env.example .env
-```
-
 Open the new **`.env`** file and fill in every empty value:
 
 ```
@@ -208,7 +198,7 @@ After changing `.env`, **stop and restart the bot**.
 | `storage.py` | Saves and loads orders in `data/orders.json` |
 | `orders_cli.py` | The manager's order viewer |
 | `config.py` | Reads `.env` and checks that nothing is missing |
-| `.env.example` | Template for your settings |
+
 
 Want to change **how the agent talks or behaves**? Edit `INSTRUCTIONS` in `bot.py`.
 
